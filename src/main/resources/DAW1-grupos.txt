@@ -1,0 +1,5 @@
+[Grupo-A]
+    -Eduardo Fernandez oliver
+    -Juan Ruiz Gomez
+    -Marta Lopez Perez
+
